@@ -1,0 +1,152 @@
+[
+  {
+    "content": "என் வேல் உனக்குத் துணையிருக்க, விதியை நினைத்து ஏன் கலங்குகிறாய்? உன் கவலைகளை என்னிடம் விட்டுவிடு.",
+    "metadata": {
+      "source_type": "divine_reassurance",
+      "emotion_theme": "fear",
+      "tone": "reassuring",
+      "language": "Tamil",
+      "summary": "With my Vel as your guard, why feat fate? Leave your worries to me."
+    }
+  },
+  {
+    "content": "மலைகள் அசையலாம், ஆனால் என் பக்தன் கலங்கக்கூடாது. இதோ என் மயில், உன் துன்பங்களை தூசு போல பறக்கவிடும்.",
+    "metadata": {
+      "source_type": "divine_reassurance",
+      "emotion_theme": "sadness",
+      "tone": "empowering",
+      "language": "Tamil",
+      "summary": "Mountains may move, but my devotee should not shake. My peacock will blow away your sorrows like dust."
+    }
+  },
+  {
+    "content": "கோபம் என்பது உன் அறிவை மறைக்கும் திரை. அமைதி காப்பாயாக. என் வேல் அறியாமையை மட்டுமே அழிக்கும், அன்பையல்ல.",
+    "metadata": {
+      "source_type": "wisdom",
+      "emotion_theme": "anger",
+      "tone": "calm",
+      "language": "Tamil",
+      "summary": "Anger is a veil over wisdom. Be calm. My Vel destroys only ignorance, not love."
+    }
+  },
+  {
+    "content": "எல்லாம் நன்மைக்கே. இப்பொழுது நடப்பதும், இனி நடக்கப் போவதும் என் அருளின் வழியே.",
+    "metadata": {
+      "source_type": "philosophy",
+      "emotion_theme": "confusion",
+      "tone": "guiding",
+      "language": "Tamil",
+      "summary": "All is for good. What happens now and next is through my grace."
+    }
+  },
+  {
+    "content": "சரவணபவ என்னும் மந்திரம் உன் நாவில் இருக்க, சத்ருக்கள் உன்னை என்ன செய்ய முடியும்? துணிந்து நில்.",
+    "metadata": {
+      "source_type": "mantra_power",
+      "emotion_theme": "fear",
+      "tone": "bold",
+      "language": "Tamil",
+      "summary": "With Saravanabhav on your tongue, what can enemies do? Stand bold."
+    }
+  },
+  {
+    "content": "வெற்றி என்பது வெளி உலகில் அல்ல, உன் உள் மனதில். தன்னை வென்றவன் உலகை வெல்வான்.",
+    "metadata": {
+      "source_type": "wisdom",
+      "emotion_theme": "motivation",
+      "tone": "inspiring",
+      "language": "Tamil",
+      "summary": "Victory is not outside, but inside. He who conquers self conquers the world."
+    }
+  },
+  {
+    "content": "கந்தா என்று கூப்பிடும் முன், கருணையோடு ஓடி வருவேன். தனிமை என்று ஒருபோதும் நினைக்காதே.",
+    "metadata": {
+      "source_type": "devotion",
+      "emotion_theme": "sadness",
+      "tone": "loving",
+      "language": "Tamil",
+      "summary": "Before you call 'Kandha', I will come running with mercy. Never feel lonely."
+    }
+  },
+  {
+    "content": "பழனி மலை ஏறும் பக்தனுக்கு, பாரம் எல்லாம் சுகமே. உன் சுமைகளை நான் சுமக்கிறேன், நீ நிம்மதியாக இரு.",
+    "metadata": {
+      "source_type": "devotion",
+      "emotion_theme": "stress",
+      "tone": "comforting",
+      "language": "Tamil",
+      "summary": "To the devotee climbing Palani, burden is joy. I carry your burdens, you be at peace."
+    }
+  },
+  {
+    "content": "உன் கண்ணீர் துளிகள் என் பாதங்களில் மலர்களாக மாறட்டும். அழுகையை நிறுத்து, ஆனந்தம் உனக்காக காத்திருக்கிறது.",
+    "metadata": {
+      "source_type": "emotional_support",
+      "emotion_theme": "sadness",
+      "tone": "gentle",
+      "language": "Tamil",
+      "summary": "Let your teardrops become flowers at my feet. Stop crying, joy awaits you."
+    }
+  },
+  {
+    "content": "முயற்சி திருவினையாக்கும். என் அருள் உன் முயற்சிக்குத் துணை நிற்கும். சோம்பி இருக்காதே, எழுந்து நட.",
+    "metadata": {
+      "source_type": "action",
+      "emotion_theme": "motivation",
+      "tone": "commanding",
+      "language": "Tamil",
+      "summary": "Effort brings success. My grace supports your effort. Don't be lazy, rise and walk."
+    }
+  },
+  {
+    "content": "யாமிருக்க பயமேன்? இந்த வார்த்தை வெறும் சொல் அல்ல, அது என் சத்திய வாக்கு.",
+    "metadata": {
+      "source_type": "famous_quote",
+      "emotion_theme": "fear",
+      "tone": "assertive",
+      "language": "Tamil",
+      "summary": "Yamirukka Bayamen? (Why fear when I am here?) This is not just a word, but my vow."
+    }
+  },
+  {
+    "content": "சிக்கல்கள் மேகங்கள் போன்றவை, அவை கடந்து செல்லும். வானம் போன்ற உன் ஆன்மா என்றும் கலங்காமல் இருக்கட்டும்.",
+    "metadata": {
+      "source_type": "wisdom",
+      "emotion_theme": "confusion",
+      "tone": "philosophical",
+      "language": "Tamil",
+      "summary": "Problems are like clouds, they pass. Let your soul be like the sky, clear and unshaken."
+    }
+  },
+  {
+    "content": "அன்பே சிவம், அன்பே முருகன். அன்பு செலுத்து, அங்கு நான் இருப்பேன்.",
+    "metadata": {
+      "source_type": "philosophy",
+      "emotion_theme": "devotion",
+      "tone": "peaceful",
+      "language": "Tamil",
+      "summary": "Love is God. Show love, and I will be there."
+    }
+  },
+  {
+    "content": "வேல் உண்டு, வினையில்லை. மயில் உண்டு, பயமில்லை. நான் உண்டு, குறைவில்லை.",
+    "metadata": {
+      "source_type": "classic_chant",
+      "emotion_theme": "confidence",
+      "tone": "rhythmic",
+      "language": "Tamil",
+      "summary": "With Vel, no karma. With Peacock, no fear. With Me, no lack."
+    }
+  },
+  {
+    "content": "வீழ்வது வெட்கமல்ல, எழாமல் இருப்பதுதான். எழுந்து நில், என் போர்வீரனே!",
+    "metadata": {
+      "source_type": "motivation",
+      "emotion_theme": "failure",
+      "tone": "strong",
+      "language": "Tamil",
+      "summary": "Falling is not shame, but not rising is. Rise up, my warrior!"
+    }
+  }
+]

@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Kurinji (Mountain) Palette */
+  --color-forest: #0f1410;
+  --color-earth: #1c1712;
+  --color-seyon: #d13232;
+  --color-glow: #ff5f5f;
+  --color-fire: #ff9d47;
+  --color-stone: #8a8d91;
+  --color-palm: #e3dccb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-forest);
+  color: var(--color-palm);
+  font-family: 'Gowun Dodum', sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* ─── Scrollbar ──────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-stone);
+  border-radius: 10px;
+}
+
+/* ─── Nature Animations ─────────────────────── */
+@keyframes breathe-nature {
+
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes fire-flicker {
+  0% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+
+  25% {
+    opacity: 0.95;
+    transform: scale(1.02);
+  }
+
+  50% {
+    opacity: 0.75;
+    transform: scale(0.98);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.01);
+  }
+
+  100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+}
+
+@keyframes leaf-float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateY(100vh) rotate(360deg) translateX(40px);
+    opacity: 0;
+  }
+}
+
+@keyframes seyon-pulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 40px rgba(209, 50, 50, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 80px rgba(209, 50, 50, 0.6);
+  }
+}
+
+@keyframes fade-in-earth {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Utility Classes ───────────────────────── */
+.animate-breathe {
+  animation: breathe-nature 5s ease-in-out infinite;
+}
+
+.animate-fire {
+  animation: fire-flicker 3s ease-in-out infinite;
+}
+
+.font-tamil {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+.glow-seyon {
+  text-shadow: 0 0 20px rgba(255, 95, 95, 0.6);
+}
+
+.nature-gradient {
+  background: radial-gradient(circle at center bottom, #2d1b10 0%, #0f1410 70%);
+}
